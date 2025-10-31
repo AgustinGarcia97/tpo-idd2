@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #0ea5e9;
+  --brand-foreground: #ffffff;
+  --surface: #0b1220;
+  --card: #111827;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-surface text-white antialiased; }
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium shadow-md transition-colors;
+  background-color: var(--brand-primary);
+  color: var(--brand-foreground);
+}
+.btn-primary:hover { filter: brightness(1.05); }
+
+.card {
+  @apply rounded-xl bg-card shadow-card border border-white/5;
+}
+
+.input {
+  @apply w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 outline-none text-white placeholder-white/50;
+}
+
+/* Mejor legibilidad en selects (dropdown) */
+select.input {
+  @apply bg-white text-black placeholder-black/50 border-black/10;
+}
+
+
